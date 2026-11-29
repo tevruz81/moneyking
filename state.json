@@ -8,7 +8,8 @@
     "AGT",
     "BLUR",
     "MANTRA",
-    "NIGHT"
+    "NIGHT",
+    "ELSA"
   ],
   "commands_set": 3,
   "history": {
@@ -169,7 +170,7 @@
   "interval": "30m",
   "last_error_slot": "30@2026-10-18T18:00",
   "last_slot": "30@2026-11-29T09:00",
-  "offset": 494260853,
+  "offset": 494260855,
   "tz": "Europe/Istanbul",
   "window": [
     0,
