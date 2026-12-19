@@ -187,7 +187,7 @@
   "interval": "30m",
   "last_error_slot": "30@2026-10-18T18:00",
   "last_slot": "30@2026-12-19T19:30",
-  "offset": 494260890,
+  "offset": 494260891,
   "tz": "Europe/Istanbul",
   "window": [
     0,
