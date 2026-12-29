@@ -8,7 +8,8 @@
     "INIT",
     "HOME",
     "BEAT",
-    "BANK"
+    "BANK",
+    "CLO"
   ],
   "commands_set": 3,
   "history": {
@@ -169,7 +170,7 @@
   "interval": "30m",
   "last_error_slot": "30@2026-10-18T18:00",
   "last_slot": "30@2026-12-29T17:30",
-  "offset": 494260905,
+  "offset": 494260907,
   "tz": "Europe/Istanbul",
   "window": [
     0,
